@@ -21,3 +21,7 @@
 1. `npx firebase login`
 2. `.firebaserc`의 `YOUR_FIREBASE_PROJECT_ID`를 Firebase 콘솔의 프로젝트 ID로 변경
 3. `npm run deploy`
+
+## 자동 배포 (GitHub Actions)
+`main` 브랜치에 푸시하면 `.github/workflows/deploy.yml`이 테스트 → 빌드 → Firebase Hosting 배포를 자동으로 실행합니다.
+테스트나 빌드가 실패하면 배포하지 않습니다. 저장소 Secrets에 `FIREBASE_SERVICE_ACCOUNT_SISU_7B238`(Firebase 서비스 계정 키 JSON)이 있어야 합니다.
